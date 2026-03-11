@@ -1,0 +1,122 @@
+{
+    "airplane": [
+        "A white airplane flies across a clear blue sky.",
+        "A passenger jet climbs above soft morning clouds.",
+        "A small airplane turns gently over a coastal city.",
+        "A silver aircraft glides smoothly before landing.",
+        "A twin engine plane flies high in bright sunlight.",
+        "An airplane crosses the horizon during sunset.",
+        "A commercial jet prepares for takeoff on the runway.",
+        "A large aircraft travels over snowy mountain peaks.",
+        "A fast jet leaves a thin trail in the sky.",
+        "An airplane banks left above the open sea."
+    ],
+    "automobile": [
+        "A red automobile is parked on a narrow street.",
+        "A compact car drives through light city traffic.",
+        "A blue sedan waits at a busy intersection.",
+        "A modern automobile moves quickly along a highway.",
+        "A small car stops beside a green traffic light.",
+        "A black automobile reflects lights after rain.",
+        "A silver car turns into a crowded avenue.",
+        "A family automobile travels down a suburban road.",
+        "A sporty car accelerates on a smooth lane.",
+        "A yellow automobile passes a row of buildings."
+    ],
+    "bird": [
+        "A small bird sits on a thin tree branch.",
+        "A colorful bird spreads its wings in sunlight.",
+        "A brown bird pecks seeds on the ground.",
+        "A bird flies low over a quiet lake.",
+        "A tiny bird rests near bright green leaves.",
+        "A wild bird sings from a wooden fence.",
+        "A bird glides between tall trees in a park.",
+        "A gray bird watches from a rooftop edge.",
+        "A bird lands gently on a garden path.",
+        "A feathered bird hops across a grassy field."
+    ],
+    "cat": [
+        "A fluffy cat sleeps on a warm sofa.",
+        "A striped cat looks out of a window.",
+        "A black cat walks quietly across the room.",
+        "A curious cat chases a small toy mouse.",
+        "A white cat sits near a sunny doorway.",
+        "A playful cat jumps onto a wooden table.",
+        "A calm cat curls up on a blanket.",
+        "A young cat watches birds in the garden.",
+        "A gray cat stretches after a short nap.",
+        "A domestic cat cleans its paws carefully."
+    ],
+    "deer": [
+        "A deer stands quietly in a forest clearing.",
+        "A young deer walks through tall green grass.",
+        "A brown deer drinks water from a stream.",
+        "A deer looks alert near the tree line.",
+        "A graceful deer runs across an open meadow.",
+        "A deer moves slowly under morning fog.",
+        "A wild deer pauses beside fallen leaves.",
+        "A deer with antlers crosses a woodland path.",
+        "A deer listens carefully in the quiet woods.",
+        "A deer grazes near rocks and shrubs."
+    ],
+    "dog": [
+        "A friendly dog runs across a grassy park.",
+        "A brown dog plays with a bright ball.",
+        "A small dog sits beside its owner.",
+        "A black dog barks near a wooden fence.",
+        "A happy dog jumps in shallow water.",
+        "A young dog chases leaves in the wind.",
+        "A white dog rests on a porch step.",
+        "A playful dog fetches a stick quickly.",
+        "A dog waits patiently by the front door.",
+        "A loyal dog walks along a dirt path."
+    ],
+    "frog": [
+        "A green frog sits on a wet leaf.",
+        "A small frog jumps near the pond edge.",
+        "A frog rests quietly on a flat stone.",
+        "A bright frog hides among tall reeds.",
+        "A tree frog clings to a thin branch.",
+        "A frog moves slowly through muddy water.",
+        "A spotted frog waits near floating plants.",
+        "A tiny frog looks out from the grass.",
+        "A frog lands softly after a quick jump.",
+        "A wild frog stays still beside the stream."
+    ],
+    "horse": [
+        "A brown horse runs across a wide field.",
+        "A black horse stands near a wooden barn.",
+        "A strong horse gallops along a dirt trail.",
+        "A white horse moves through tall grass.",
+        "A young horse drinks from a water trough.",
+        "A horse trots calmly beside a fence.",
+        "A horse with a long mane looks ahead.",
+        "A farm horse pulls lightly on a rope.",
+        "A horse grazes under a cloudy sky.",
+        "A fast horse turns around a corner."
+    ],
+    "ship": [
+        "A large ship sails across calm ocean water.",
+        "A cargo ship moves slowly near the harbor.",
+        "A white ship passes under a cloudy sky.",
+        "A ship travels through gentle evening waves.",
+        "A naval ship heads toward the open sea.",
+        "A ship leaves a bright wake behind it.",
+        "A passenger ship approaches a busy port.",
+        "A steel ship crosses deep blue water.",
+        "A ship turns carefully near the coastline.",
+        "A distant ship appears near the horizon."
+    ],
+    "truck": [
+        "A blue truck drives on a long highway.",
+        "A cargo truck carries boxes through the city.",
+        "A red truck stops near a loading dock.",
+        "A heavy truck moves along an industrial road.",
+        "A delivery truck parks beside a warehouse.",
+        "A white truck turns at the traffic light.",
+        "A large truck climbs a steep hill slowly.",
+        "A truck with trailers travels at night.",
+        "A pickup truck crosses a dusty rural path.",
+        "A transport truck passes under a bridge."
+    ]
+}

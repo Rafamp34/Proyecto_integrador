@@ -1,0 +1,9 @@
+torch
+torchvision
+torchaudio
+numpy
+pillow
+matplotlib
+tqdm
+gradio
+scikit-learn
