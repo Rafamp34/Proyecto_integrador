@@ -43,7 +43,7 @@ def load_descriptions(json_path: str) -> Dict[str, List[str]]:
 
 def tokenize(text: str) -> List[str]:
     text = text.lower().strip()
-    text = re.sub(r"[^a-z0-9\\s]", "", text)
+    text = re.sub(r"[^a-z0-9\s]", "", text)
     return [tok for tok in text.split() if tok]
 
 
